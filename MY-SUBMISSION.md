@@ -25,3 +25,5 @@ Implementing the core rendering the board, cards, text-editor and drag-drop feat
 - Got a bug where the note cards were not rendering after implementing SortableJS, spent valuable time trying to fix it. (thought about not implementing sortablejs to focus on remaining  functionality...)
 - 
 
+04:42
+Implemented sanitation, reoder tests, failed to implement cypress tests as I don't have time...

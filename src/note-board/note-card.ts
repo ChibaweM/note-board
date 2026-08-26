@@ -28,6 +28,7 @@ export class NoteCard extends LitElement {
       border-radius: 8px;
       padding: 1rem;
       transition: box-shadow 0.15s;
+      min-width: 0;
     }
 
     :host(:hover) {
@@ -58,7 +59,7 @@ export class NoteCard extends LitElement {
       padding: 0.25rem 0.5rem;
       width: 100%;
       box-sizing: border-box;
-      background: var(--input-bg, #fff);
+      background: var(--input-bg, #333);
       color: inherit;
     }
 
@@ -67,6 +68,9 @@ export class NoteCard extends LitElement {
       line-height: 1.55;
       color: var(--body-color, #333);
       word-break: break-word;
+      overflow-wrap: break-word;
+      max-height: 20rem;
+      overflow-y: auto;
     }
 
     .body-view :first-child {
