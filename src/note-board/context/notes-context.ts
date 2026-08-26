@@ -11,7 +11,7 @@ export interface BoardContext {
         id: string,
         patch: Partial<Pick<Note, 'title' | 'bodyHtml' | 'order'>>,
     ): Promise<void>;
-    deleteNode(id: string): Promise<void>;
+    deleteNote(id: string): Promise<void>;
     reorderNotes(orderedIds: string[]): Promise<void>;
     retry(): void;
 }
