@@ -23,7 +23,7 @@ export class NoteCard extends LitElement {
   static override styles = css`
     :host {
       display: block;
-      background: var(--card-bg, #fff);
+      background: var(--card-bg, #333);
       border: 1px solid var(--border, #d0d7de);
       border-radius: 8px;
       padding: 1rem;
@@ -66,7 +66,7 @@ export class NoteCard extends LitElement {
     .body-view {
       font-size: 0.92rem;
       line-height: 1.55;
-      color: var(--body-color, #333);
+      color: var(--body-color, #fff);
       word-break: break-word;
       overflow-wrap: break-word;
       max-height: 20rem;
@@ -83,7 +83,7 @@ export class NoteCard extends LitElement {
 
     .editor-wrapper {
       margin: 0.5rem 0;
-      border: 1px solid var(--border, #d0d7de);
+      border: 1px solid var(--border, #fff);
       border-radius: 4px;
     }
 
@@ -101,7 +101,7 @@ export class NoteCard extends LitElement {
       border-radius: 4px;
       cursor: pointer;
       border: 1px solid var(--border, #d0d7de);
-      background: var(--btn-bg, #f6f8fa);
+      background: var(--btn-bg, #333);
       color: inherit;
     }
 

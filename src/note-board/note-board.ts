@@ -217,9 +217,7 @@ export class NoteBoard extends LitElement {
     this.sortableInstance = null;
 
     for (const note of reordered) {
-      api.update(note.id, { order: note.order }).catch(() => {
-        // Silently ignore — the UI already reflects the user's intent.
-      });
+      api.update(note.id, { order: note.order }).catch(() => {});
     }
 
     return Promise.resolve();
