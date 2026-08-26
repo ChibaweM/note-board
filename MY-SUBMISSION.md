@@ -81,3 +81,15 @@ Implemented sanitation, reoder tests, failed to implement cypress tests as I don
 
 05:40
 Spent the last few minutes trying to fix small bugs for functional reqiurements...
+
+## How to run locally
+
+Clone the repo
+
+cd into th root directory
+
+```bash
+npm install
+
+npm run dev
+```
